@@ -1,18 +1,11 @@
 {
-  "name": "Kozmik Halay Perisi",
-  "short_name": "HalayPerisi",
-  "description": "Sonsuz Uzayda Göktaşı Canavarları ve Maraş Halayı Oyunu",
-  "start_url": "./index.html",
-  "display": "fullscreen",
-  "orientation": "landscape",
-  "background_color": "#030712",
-  "theme_color": "#ff2a85",
-  "icons": [
-    {
-      "src": "icon.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
-  ]
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Goktasi",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Göktaşı",
+  "start_url": "/",
+  "theme_color": "#ffffff"
 }
