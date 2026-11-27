@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#030712" />
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff2a85" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#ff2a85" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="wing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#ff70a6" />
+      <stop offset="100%" stop-color="#facc15" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Circle -->
+  <rect width="512" height="512" rx="110" fill="url(#bg)" />
+
+  <!-- Outer Star Magic Glow -->
+  <circle cx="256" cy="256" r="210" fill="url(#glow)" />
+
+  <!-- Asteroid Rock Backing -->
+  <polygon points="120,180 180,110 320,90 410,170 430,310 360,420 200,440 100,340" fill="#334155" stroke="#ff2a85" stroke-width="8" />
+
+  <!-- Pink Crystal Fracture Lines -->
+  <line x1="200" y1="180" x2="256" y2="256" stroke="#ff2a85" stroke-width="6" />
+  <line x1="256" y1="256" x2="340" y2="200" stroke="#ff70a6" stroke-width="5" />
+  <line x1="256" y1="256" x2="280" y2="350" stroke="#f472b6" stroke-width="6" />
+
+  <!-- Flying Fairy Wings -->
+  <path d="M 256,230 Q 140,110 110,210 Q 140,290 256,260 Z" fill="url(#wing)" opacity="0.85" />
+  <path d="M 256,230 Q 372,110 402,210 Q 372,290 256,260 Z" fill="url(#wing)" opacity="0.85" />
+
+  <!-- Fairy Body & Halo -->
+  <circle cx="256" cy="180" r="18" fill="#facc15" stroke="#ffffff" stroke-width="4" />
+  <ellipse cx="256" cy="150" rx="35" ry="12" fill="none" stroke="#fef08a" stroke-width="5" />
+  <path d="M 256,198 L 270,290 L 256,310 L 242,290 Z" fill="#ffffff" />
+
+  <!-- Magical Star Core -->
+  <polygon points="256,210 266,235 295,235 272,252 280,278 256,262 232,278 240,252 217,235 246,235" fill="#facc15" stroke="#ffffff" stroke-width="3" />
+</svg>
